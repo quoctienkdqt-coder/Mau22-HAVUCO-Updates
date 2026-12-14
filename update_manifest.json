@@ -1,7 +1,7 @@
 {
-    "version": "1.2.14",
-    "download_url": "https://github.com/quoctienkdqt-coder/Mau22-HAVUCO-Updates/releases/download/1.2.14/mysetup_havuco.exe",
-    "sha256": "fcb297eb18671b53ca4f3ed31452504471be7476fa63e66824f2a3aacb119129",
-    "signature": "mvgvIP4fcbGsEbxKjy/Nwol95/nmbjiO3bPmKKS+ALV8EPzF0tKWGHI76duJjKO4OvHVBfSLKhAkQ/h4P/OXAA==",
-    "release_notes": "- Đội AI: sửa lỗi bỏ trống giấy phép khai thác khi giấy phép không in tên tàu, chỉ in số đăng ký tàu (VD giấy phép biển cả Sri Lanka). Nay ghép giấy phép với tàu theo số đăng ký RFMO / quốc gia.\n- Đội AI: ô \"Đối tượng được phép khai thác\" lấy đúng danh sách loài trên giấy phép, chép nguyên văn cả tên địa phương trong ngoặc.\n- Nhật ký sử dụng AI của bản công ty ghi vào tab riêng \"API_Log_HAVUCO\" trên Google Sheet.\n- Nút \"Kiểm tra kết nối\" ở mục KEY AI CÔNG TY hoạt động đúng với cổng AI công ty; báo rõ khi cần bật VPN.\n- Đọc chứng từ: gửi thẳng nội dung file qua cổng AI công ty."
+    "version": "1.2.15",
+    "download_url": "https://github.com/quoctienkdqt-coder/Mau22-HAVUCO-Updates/releases/download/1.2.15/mysetup_havuco.exe",
+    "sha256": "f9cf4d89110c5636ce30cfc8debf7278d924eb7ac73607aad6f4e6fc0f6c3fb8",
+    "signature": "FeIc2K+ZSJFPSJr/UtY7Ub5UWSQko/SKoBdhDEfe9wQ0slMKjm0UoqcaS9HmxDAjpVytlL2t2TlDbOTah1sVBw==",
+    "release_notes": "- Báo cáo IUU: mục 'Tàu vi phạm IUU' ghi đủ link cổng IUU toàn cầu (iuu-vessels.org), kèm link danh sách IUU của tổ chức quản lý vùng biển."
 }
